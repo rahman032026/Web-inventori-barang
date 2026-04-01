@@ -1,0 +1,10 @@
+[DB] Config loaded {
+  host: 'localhost',
+  port: 5432,
+  user: 'postgres',
+  database: 'inventori-db',
+  passwordType: 'string',
+  hasPassword: true
+}
+Server running on http://localhost:4001
+LAN access: http://192.168.23.213:4001
